@@ -4,7 +4,7 @@ Aplicação de gestão de venda e suporte de periféricos para PC.
 Desenvolvida em Python para a UC Ambientes de Desenvolvimento Colaborativo.
 
 ## Equipa
-- André (GitHub: @AndreLmss)
+- André Luiz a91349 (GitHub: @AndreLmss)
 - Nome do colega 2 (GitHub: @username2)
 - Nome do colega 3 (GitHub: @username3)
 
